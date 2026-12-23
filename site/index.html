@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>flowLabs: AI that takes on your team’s manual work | Mukarram Murtaza</title>
+<meta name="description" content="I’m Mukarram Murtaza, a freelance AI and data engineer. I take one manual job at a time, like enquiries, invoices or reports, and get it running inside the tools you already use.">
+<meta name="theme-color" content="#066caa">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="flowLabs">
+<meta property="og:title" content="flowLabs: Hand me the work nobody on your team wants">
+<meta property="og:description" content="AI agents, data pipelines and custom ERPs by Mukarram Murtaza. One job at a time, inside the tools you already use.">
+<!-- SETTING: the site's full address, used three times below. Change all three if it moves to its own domain. -->
+<link rel="canonical" href="https://mukarrammurtaza.github.io/flowlabs/">
+<meta property="og:url" content="https://mukarrammurtaza.github.io/flowlabs/">
+<meta property="og:image" content="https://mukarrammurtaza.github.io/flowlabs/assets/img/social.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Coloured document tiles streaming through a glass ring, beside the words: Hand me the work nobody on your team wants.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<link rel="preload" href="assets/fonts/zalando-sans-expanded-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+<noscript><style>.line,.stage,.services-stage,.count-stage,.contact-stage,.held-label{display:none!important}.services,.count{display:block!important}.services article{min-height:0!important;padding:32px 0}.count,.contact{min-height:0!important;padding-top:var(--gap)!important;padding-bottom:var(--gap)!important}</style></noscript>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<canvas class="line" aria-hidden="true"></canvas>
+
+<header class="top">
+  <a class="logo" href="#main" aria-label="flowLabs, back to top"><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#mark"/></svg>flowLabs</a>
+  <nav aria-label="Main">
+    <a href="#services">What I do</a>
+    <a class="wide" href="#how">How I work</a>
+    <a href="#work">Work</a>
+    <a class="wide" href="#background">Background</a>
+  </nav>
+  <a class="btn btn-small" href="#contact">Contact</a>
+</header>
+
+<main id="main">
+  <section class="hero" data-form="flow">
+    <picture class="poster"><source media="(max-width:560px)" srcset="assets/img/poster-phone.webp"><img src="assets/img/poster.webp" width="1600" height="1000" alt="" fetchpriority="high"></picture>
+    <div class="hero-copy">
+      <h1>Hand me the work nobody on your team wants</h1>
+      <p class="lead">I’m Mukarram Murtaza, an AI and data engineer. I get jobs like enquiries, invoices and reports running inside the tools you already use, and I build them to check their own work.</p>
+      <p class="actions">
+        <a class="btn" data-contact="Email me" href="https://www.upwork.com/freelancers/~012e3d722eb861364e" rel="noopener">Message me on Upwork</a>
+        <a class="link" data-second hidden href="https://www.upwork.com/freelancers/~012e3d722eb861364e" rel="noopener">See me on Upwork</a>
+        <a class="link" href="#how">See how it works</a>
+      </p>
+    </div>
+    <div class="hero-stage" data-stage></div>
+    <p class="held-label" data-held-label>Couldn’t be confirmed.<br>Held for a person.</p>
+  </section>
+
+  <section class="services" id="services" data-stages>
+    <div class="services-stage" data-stage-shared></div>
+    <div class="services-list">
+      <h2>What you can hand me</h2>
+      <article data-form="helix">
+        <div class="stage" data-stage></div>
+        <h3>Answering every enquiry</h3>
+        <p>An AI agent replies, asks the right questions, follows up and books the call into your calendar. When it isn’t sure, it asks a person.</p>
+      </article>
+      <article data-form="lanes">
+        <div class="stage" data-stage></div>
+        <h3>Reading the paperwork and the data</h3>
+        <p>Invoices, IDs, old spreadsheets and live feeds go in. Clean rows and dashboards come out. Anything doubtful is set aside where you can see it.</p>
+      </article>
+      <article data-form="wall">
+        <div class="stage" data-stage></div>
+        <h3>Running the office from one place</h3>
+        <p>Staff records, leave, payroll, forms, vehicles and housing in one custom ERP, built around how your company already works.</p>
+      </article>
+      <article data-form="bridge">
+        <div class="stage" data-stage></div>
+        <h3>Typing the same thing twice</h3>
+        <p>I connect your email, calendar, CRM, spreadsheets and ERP, so a record goes in once and turns up everywhere it’s needed.</p>
+      </article>
+      <article data-form="fault">
+        <div class="stage" data-stage></div>
+        <h3>Fixing the AI you already paid for</h3>
+        <p>Agents that say “done” when nothing happened. Automations that stop without telling anyone. I find the cause, show you, and fix it. I’ve fixed 12+ failures in live systems.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="count" data-form="count">
+    <div class="count-stage" data-stage></div>
+    <div class="count-copy">
+      <h2>154 claims. Every one checked.</h2>
+      <p>AI sometimes says “done” when nothing happened, so I don’t take its word for it. In testing, each time one of my agents reported a step, separate code looked in the real mailbox, calendar or CRM. All 154 claims were there.</p>
+      <p>I also broke things on purpose, so the agents reported 4 things that never happened. All 4 were caught and held for a person.</p>
+      <p class="fine">Tested on 41 made-up enquiries with a free AI model on a laptop. <a href="https://github.com/mukarrammurtaza/lead-agents#measured-results" rel="noopener">Read the full results</a></p>
+    </div>
+  </section>
+
+  <div data-cover class="cover">
+  <section class="how" id="how">
+    <h2>Start with one job, then decide</h2>
+    <p class="lead">You agree the price before I build anything. Stop after any step and keep what’s been built.</p>
+    <ol>
+      <li>
+        <div><h3>Which job is worth handing over first?</h3><p>We go through how the work gets done today, with a few real examples. If a job isn’t worth automating, I’ll say so.</p></div>
+        <div class="get"><h4>You get</h4><ul><li>The jobs worth handing over, ranked by the hours each could save</li><li>A plain plan and a price for the first one</li><li>Real examples with known answers, to test it against</li></ul></div>
+        <p class="why">Automating the wrong job wastes the whole budget, so we settle this before anything is built.</p>
+      </li>
+      <li>
+        <div><h3>Does it work on your real work?</h3><p>I build that one job into the tools you already use and run it on your examples. A person approves anything where a mistake costs money.</p></div>
+        <div class="get"><h4>You get</h4><ul><li>One job running from start to finish</li><li>A count of what it got right and wrong</li><li>The code, the tests and plain instructions</li></ul></div>
+        <p class="why">Gartner expects <a href="https://www.gartner.com/en/newsroom/press-releases/2025-06-25-gartner-predicts-over-40-percent-of-agentic-ai-projects-will-be-canceled-by-end-of-2027" rel="noopener">over 40% of AI agent projects</a> to be cancelled by the end of 2027, over rising costs, unclear value or weak risk controls. So yours starts small, with a result you can count.</p>
+      </li>
+      <li>
+        <div><h3>What happens once it’s live?</h3><p>I keep an eye on it, fix what changes, and take the next job when you’re ready. Or your own developer picks it up from the instructions.</p></div>
+        <div class="get"><h4>You get</h4><ul><li>A fixed number of hours each month for checks and small fixes</li><li>A short monthly report on what ran and what failed</li><li>The next job, built and tested the same way</li></ul></div>
+        <p class="why">Your tools, your rules and the AI models all keep changing. Somebody has to notice when that breaks something.</p>
+      </li>
+    </ol>
+    <div class="ways">
+      <h3>Three ways to start</h3>
+      <dl>
+        <div><dt>I know the job</dt><dd>Tell me what it is and which tools it touches. I’ll reply with how I’d approach it.</dd></div>
+        <div><dt>My AI isn’t working</dt><dd>I test the agent or automation you already have, and show you where it fails and what to fix first.</dd></div>
+        <div><dt>I’m not sure where to begin</dt><dd>Give me about a week. I talk to you and your team, then rank what to automate, with the hours it could save.</dd></div>
+      </dl>
+      <p class="ask"><a class="link" href="#contact">Tell me which one is you</a></p>
+    </div>
+  </section>
+
+  <section class="work" id="work">
+    <h2>How I’ve helped businesses</h2>
+
+    <article class="project flowsense">
+      <div class="project-copy">
+        <h3>HR for 3,000 people, 95% paperless</h3>
+        <p class="what">Staff records, leave, payroll, HR forms, vehicles and housing, all in one system called Flowsense.</p>
+        <p>The first version ran HR for a 3,000-employee company in Qatar, took it 95% paperless and cut reporting effort by 90%. I’m its sole developer, and I’ve since added AI that imports old spreadsheets and reads documents.</p>
+        <p><a class="link" href="https://github.com/mukarrammurtaza/flowsense" rel="noopener">Take the Flowsense tour on GitHub</a></p>
+      </div>
+      <figure class="shot main"><picture><source media="(max-width:560px)" srcset="assets/img/phone-employees-1000.webp" width="1000" height="842"><img src="assets/img/flowsense-employees-1800.webp" srcset="assets/img/flowsense-employees-900.webp 900w, assets/img/flowsense-employees-1800.webp 1800w" sizes="(max-width: 900px) 92vw, 64vw" width="1800" height="1161" loading="lazy" alt="Flowsense employee list: names, codes, status and position in one searchable table"></picture></figure>
+      <figure class="shot"><picture><source media="(max-width:560px)" srcset="assets/img/phone-import-1000.webp" width="1000" height="536"><img src="assets/img/flowsense-import-1300.webp" srcset="assets/img/flowsense-import-700.webp 700w, assets/img/flowsense-import-1300.webp 1300w" sizes="(max-width: 900px) 92vw, 46vw" width="1300" height="822" loading="lazy" alt="Spreadsheet import in Flowsense, with a repeated code, a missing name and an impossible date marked in red"></picture><figcaption>Importing an old spreadsheet. Each mistake is marked, and nothing is saved until you confirm.</figcaption></figure>
+      <figure class="shot"><picture><source media="(max-width:560px)" srcset="assets/img/phone-payroll-1000.webp" width="1000" height="621"><img src="assets/img/flowsense-payroll-1300.webp" srcset="assets/img/flowsense-payroll-700.webp 700w, assets/img/flowsense-payroll-1300.webp 1300w" sizes="(max-width: 900px) 92vw, 46vw" width="1300" height="838" loading="lazy" alt="Flowsense payroll run with orders, deductions and total payable for each rider"></picture><figcaption>A monthly payroll run, built from the orders file. All screens show made-up data.</figcaption></figure>
+    </article>
+
+    <div class="cases">
+      <article><h3>Images that kept going missing</h3><p>At Abyss Solutions, nearly 1 in 10 of a client’s images were being dropped. I traced it to one bad camera file. The next load of 594 images lost none.</p></article>
+      <article><h3>Meetings people could look back on</h3><p>At Arthur Technologies, I worked on AI meeting summaries, conversation recall and live notes for a virtual meeting app. Engagement rose 20%.</p></article>
+    </div>
+
+    <div class="demos">
+      <h2>Two demos you can check yourself</h2>
+      <p>I built these on made-up data to show how I work. The code and every result are public.</p>
+    </div>
+
+    <article class="project leads">
+      <figure class="shot main"><picture><source media="(max-width:560px)" srcset="assets/img/phone-caught-749.webp" width="749" height="469"><img src="assets/img/lead-caught-1240.webp" srcset="assets/img/lead-caught-700.webp 700w, assets/img/lead-caught-1240.webp 1240w" sizes="(max-width: 900px) 92vw, 58vw" width="1240" height="838" loading="lazy" alt="Lead Agents: an agent reported that an email was sent, the checker found no such email, and the lead is waiting for a person"></picture></figure>
+      <div class="project-copy">
+        <h3>Lead Agents</h3>
+        <p class="what">Agents that answer website enquiries, follow up, and book the call into your calendar.</p>
+        <dl>
+          <div><dt>First reply sent in about</dt><dd>6 seconds</dd></div>
+          <div><dt>Right next step chosen</dt><dd>40 of 41</dd></div>
+          <div><dt>Bookings correct</dt><dd>22 of 22</dd></div>
+          <div><dt>Replies with an invented fact</dt><dd>0 of 29</dd></div>
+        </dl>
+        <p class="fine">Tested on 41 made-up enquiries with a free AI model on a laptop.</p>
+        <p><a class="link" href="https://github.com/mukarrammurtaza/lead-agents" rel="noopener">See Lead Agents on GitHub</a></p>
+      </div>
+    </article>
+
+    <article class="project invoices">
+      <div class="project-copy">
+        <h3>Invoice Matcher</h3>
+        <p class="what">Reads a supplier invoice, matches every line to your products, checks the maths and makes a file for your ERP.</p>
+        <dl>
+          <div><dt>Lines accepted without review that were right</dt><dd>40 of 40</dd></div>
+          <div><dt>Products matched</dt><dd>82 of 84</dd></div>
+          <div><dt>Planted price and maths errors flagged</dt><dd>6 of 6</dd></div>
+        </dl>
+        <p class="fine">Tested on 12 made-up invoices from three suppliers. The two wrong matches were sent to a person.</p>
+        <p><a class="link" href="https://github.com/mukarrammurtaza/invoice-matcher" rel="noopener">See Invoice Matcher on GitHub</a></p>
+      </div>
+      <div class="before-after">
+        <figure class="shot paper"><img src="assets/img/invoice-paper-720.webp" srcset="assets/img/invoice-paper-400.webp 400w, assets/img/invoice-paper-720.webp 720w" sizes="(max-width: 900px) 44vw, 22vw" width="720" height="631" loading="lazy" alt="A supplier’s PDF invoice, number OL-88123, with nine lines"></figure>
+        <figure class="shot screen"><picture><source media="(max-width:560px)" srcset="assets/img/phone-review-1000.webp" width="1000" height="557"><img src="assets/img/invoice-review-1296.webp" srcset="assets/img/invoice-review-700.webp 700w, assets/img/invoice-review-1296.webp 1296w" sizes="(max-width: 900px) 88vw, 46vw" width="1296" height="906" loading="lazy" alt="Invoice Matcher review screen for the same invoice, OL-88123, with all nine lines matched to products"></picture></figure>
+        <p class="fine">The same invoice, before and after.</p>
+      </div>
+    </article>
+
+    <!-- NEXT PROJECT: goes here, as another <article class="project leads">. See README.md. -->
+  </section>
+
+  <section class="background" id="background">
+    <h2>Who you’d be working with</h2>
+    <ol>
+      <li><p class="when">Feb 2025 to Nov 2026</p><div><h3>Data Engineer, Abyss Solutions</h3><p>AI that turns drone and laser-scan images into 3D models and defect reports for oil, gas and marine clients. I kept models running and shipped fixes to live client systems.</p></div></li>
+      <li><p class="when">Jan 2024 to Feb 2025</p><div><h3>Software Engineer II, Arthur Technologies</h3><p>AI features for a virtual meeting app, built on the OpenAI API.</p></div></li>
+      <li><p class="when">Feb 2022 to Dec 2023</p><div><h3>Software Engineer, a Qatar-based company</h3><p>The HR system that became Flowsense, with 1,200+ users.</p></div></li>
+      <li><p class="when">2024</p><div><h3>BS Computer Science, FAST-NUCES Lahore</h3><p>I work remotely from Pakistan (UTC+5), two hours ahead of Doha.</p></div></li>
+    </ol>
+  </section>
+  </div>
+
+  <section class="contact" id="contact" data-form="close">
+    <div class="contact-copy">
+      <h2>Which job should go first?</h2>
+      <p class="lead">A few lines is enough: what the job is, how it gets done today and which tools it touches. I’ll reply with how I’d approach it.</p>
+      <p class="actions">
+        <a class="btn" data-contact="Email me" href="https://www.upwork.com/freelancers/~012e3d722eb861364e" rel="noopener">Message me on Upwork</a>
+        <a class="link" data-second hidden href="https://www.upwork.com/freelancers/~012e3d722eb861364e" rel="noopener">Message me on Upwork</a>
+      </p>
+      <p class="fine" data-address hidden></p>
+    </div>
+    <div class="contact-stage" data-stage></div>
+    <footer>
+      <p>© 2026 Mukarram Murtaza</p>
+      <ul>
+        <li><a href="https://github.com/mukarrammurtaza" rel="noopener">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/mukarrammurtaza" rel="noopener">LinkedIn</a></li>
+        <li><a href="https://www.upwork.com/freelancers/~012e3d722eb861364e" rel="noopener">Upwork</a></li>
+      </ul>
+    </footer>
+  </section>
+</main>
+<svg width="0" height="0" class="defs" aria-hidden="true"><symbol id="mark" viewBox="0 0 32 32"><ellipse cx="17" cy="16" rx="8.5" ry="13" fill="none" stroke="currentColor" stroke-width="4"/><rect x="1" y="13.4" width="22" height="5.2" rx="2.2" fill="var(--accent)"/></symbol></svg>
+</body>
+</html>

@@ -1,0 +1,6 @@
+.cache/
+.DS_Store
+__pycache__/
+# working notes, kept on this computer only
+.impeccable/
+PRODUCT.md
