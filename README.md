@@ -43,7 +43,7 @@ In `site/index.html`, find `NEXT PROJECT`. Copy the Lead Agents block (`<article
 
 ## Tools
 
-The Python tools need `playwright`, `pillow` and `numpy`, plus Google Chrome. Start the site on port 4173 first.
+The Python tools need `playwright` and `pillow`, plus Google Chrome. Start the site on port 4173 first.
 
 | Command | What it does |
 |---|---|
