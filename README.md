@@ -43,7 +43,7 @@ In `site/index.html`, find `NEXT PROJECT`. Copy the Lead Agents block (`<article
 
 ## Tools
 
-The Python tools need `playwright`, `pillow`, `numpy` and `imageio-ffmpeg`, plus Google Chrome. Start the site on port 4173 first.
+The Python tools need `playwright`, `pillow` and `numpy`, plus Google Chrome. Start the site on port 4173 first.
 
 | Command | What it does |
 |---|---|
@@ -52,7 +52,6 @@ The Python tools need `playwright`, `pillow`, `numpy` and `imageio-ffmpeg`, plus
 | `tools/subpath.py OUT` | Checks the site under `/flowlabs/`, the way GitHub Pages serves it |
 | `tools/pages.py OUT` | Checks every page's title, description, address, links, pictures and layout. Add `https://mukarrammurtaza.github.io` to check the live site |
 | `tools/stills.py` | Rebuilds the social image, icons and fallback pictures |
-| `tools/record.py wide` or `tall` | Records the promo video into `video/` |
 
 ## Credits
 
