@@ -16,11 +16,14 @@ jobs = {  # name: (source, crop box as fractions, widths)
     "lead-caught": (root / "lead-agents/portfolio-upload/2-caught-false-claim.png", (.07, 0, .93, .93), (1240, 700)),
     "invoice-review": (root / "invoice-matcher/docs/review-screen.png", (0, 0, 1, .95), (1296, 700)),
     "invoice-paper": (paper, (0, 0, 1, .62), (720, 400)),
+    "flowsense-rates": (fs / "payroll-setup.png", (.462, .125, .925, .46), (1200, 700)),
+    "lead-booked": (root / "lead-agents/portfolio-upload/3-booked-lead.png", (.07, 0, .93, .93), (1240, 700)),
     # phone crops: the part of each screen worth reading at that size
     "phone-employees": (fs / "employees.png", (.03, .24, .345, .594), (1000,)),
     "phone-import": (fs / "import-check.png", (.08, .335, .42, .60), (1000,)),
     "phone-payroll": (fs / "salaries.png", (.535, .285, .918, .602), (1000,)),
     "phone-caught": (root / "lead-agents/portfolio-upload/2-caught-false-claim.png", (.655, .495, .915, .755), (749,)),
+    "phone-booked": (root / "lead-agents/portfolio-upload/3-booked-lead.png", (.655, .245, .915, .71), (749,)),
     "phone-review": (root / "invoice-matcher/docs/review-screen.png", (.512, .42, .915, .725), (1000,)),
 }
 for name, (src, (l, t, r, b), widths) in jobs.items():

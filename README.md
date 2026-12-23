@@ -13,11 +13,12 @@ Then open http://localhost:4173. It needs a server because the scripts are JavaS
 ## Settings
 
 1. **Email.** Put your address in `site/config.js`. Until then the main buttons go to Upwork. Once it's set they become "Email me", with Upwork second.
-2. **Address.** The social preview uses `https://mukarrammurtaza.github.io/flowlabs/`. If the site moves, change the three lines under `SETTING` in `site/index.html`.
+2. **Address.** Search engines and social previews use `https://mukarrammurtaza.github.io/flowlabs/`. If the site moves, replace that address in every `site/**/index.html`, `site/sitemap.xml` and `tools/pages.py`.
 
 ## Change it
 
 - Words and layout: `site/index.html` and `site/style.css`. No build step.
+- Job pages: `site/invoice-automation/`, `site/fix-ai-agents/`, `site/ai-lead-follow-up/` and `site/custom-hr-system/`, one `index.html` each. If you add one, link to it from the home page, add it to `site/sitemap.xml` and run `tools/pages.py`.
 - Colours: the variables at the top of `site/style.css`. The 3D scene reads the same ones.
 - The 3D scene: edit `src/scene.js`, then run `tools/build.sh` (needs `esbuild`, from `brew install esbuild`).
 
@@ -36,6 +37,10 @@ All links inside the site are relative, so it also works on any other static hos
 
 In `site/index.html`, find `NEXT PROJECT`. Copy the Lead Agents block (`<article class="project leads">`) there, swap in the new screenshot, words, results and link, and change the heading "Two demos you can check yourself" to "Three". Add numbers only once the tests are final.
 
+## Search engines
+
+`site/sitemap.xml` lists every page. The `.txt` file beside it is a public IndexNow key, which lets you tell Bing and others about a changed page. Google needs its own sign-up: add the site in Google Search Console and submit the sitemap there.
+
 ## Tools
 
 The Python tools need `playwright`, `pillow`, `numpy` and `imageio-ffmpeg`, plus Google Chrome. Start the site on port 4173 first.
@@ -45,6 +50,7 @@ The Python tools need `playwright`, `pillow`, `numpy` and `imageio-ffmpeg`, plus
 | `tools/shots.py OUT 1440x900,390x844` | Screenshots each section, reports console errors and sideways overflow |
 | `tools/check.py OUT` | Frame rate, page weight, layout shift, keyboard order, and the page without JavaScript or WebGL |
 | `tools/subpath.py OUT` | Checks the site under `/flowlabs/`, the way GitHub Pages serves it |
+| `tools/pages.py OUT` | Checks every page's title, description, address, links, pictures and layout. Add `https://mukarrammurtaza.github.io` to check the live site |
 | `tools/stills.py` | Rebuilds the social image, icons and fallback pictures |
 | `tools/record.py wide` or `tall` | Records the promo video into `video/` |
 

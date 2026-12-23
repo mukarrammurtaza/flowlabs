@@ -37,4 +37,5 @@ const boot = async () => {
     console.info('3D scene skipped:', err.message);
   }
 };
-if (document.readyState === 'complete') boot(); else addEventListener('load', boot, { once: true });
+if (!canvas) { /* the job pages have no scene */ }
+else if (document.readyState === 'complete') boot(); else addEventListener('load', boot, { once: true });

@@ -248,6 +248,9 @@ Used three times, on the deep panel only. Each row answers three things in this 
 
 The titles carry "1.", "2." and "3." because the steps really happen in that order. The three ways to start below are a choice, so they have no numbers.
 
+### Job page
+One page per job, without the 3D so it opens fast. Blue ground first: headline and Contact button left, one real screen running off the right edge. Then the sheet: section heading in the left 4 parts, reading in the right 7, using result rows, tile bullets or a numbered list only when the order matters. It closes with a question, the Contact button and links to the other jobs.
+
 ### Result rows
 Plain description on the left, the count on the right ("40 of 41"), 1px lines between. The test conditions follow straight after, in small text.
 

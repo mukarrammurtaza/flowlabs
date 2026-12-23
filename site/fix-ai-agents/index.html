@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fix an AI Agent That Says “Done” When It Isn’t | flowLabs</title>
+<meta name="description" content="Your AI agent says the email was sent, but it wasn’t. How to check it yourself, what usually breaks, and how I test and fix AI agents and automations.">
+<meta name="theme-color" content="#066caa">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="flowLabs">
+<meta property="og:title" content="Your AI agent says it’s done. Is it?">
+<meta property="og:description" content="Your AI agent says the email was sent, but it wasn’t. How to check it yourself, what usually breaks, and how I test and fix AI agents and automations.">
+<!-- SETTING: the site's full address. See README.md if it moves. -->
+<link rel="canonical" href="https://mukarrammurtaza.github.io/flowlabs/fix-ai-agents/">
+<meta property="og:url" content="https://mukarrammurtaza.github.io/flowlabs/fix-ai-agents/">
+<meta property="og:image" content="https://mukarrammurtaza.github.io/flowlabs/assets/img/social.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Service",
+   "@id": "https://mukarrammurtaza.github.io/flowlabs/fix-ai-agents/#service",
+   "name": "AI agent testing and repair",
+   "serviceType": "AI agent testing and repair",
+   "description": "Your AI agent says the email was sent, but it wasn’t. How to check it yourself, what usually breaks, and how I test and fix AI agents and automations.",
+   "url": "https://mukarrammurtaza.github.io/flowlabs/fix-ai-agents/",
+   "provider": {
+    "@type": "Person",
+    "@id": "https://mukarrammurtaza.github.io/flowlabs/#mukarram",
+    "name": "Mukarram Murtaza",
+    "url": "https://mukarrammurtaza.github.io/flowlabs/"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "flowLabs",
+     "item": "https://mukarrammurtaza.github.io/flowlabs/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Fixing AI agents",
+     "item": "https://mukarrammurtaza.github.io/flowlabs/fix-ai-agents/"
+    }
+   ]
+  }
+ ]
+}
+</script>
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
+<link rel="preload" href="../assets/fonts/zalando-sans-expanded-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../style.css">
+<script type="module" src="../main.js"></script>
+</head>
+<body class="page">
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <a class="logo" href="../" aria-label="flowLabs, home page"><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#mark"/></svg>flowLabs</a>
+  <nav aria-label="Main">
+    <a href="../#services">What I do</a>
+    <a class="wide" href="../#how">How I work</a>
+    <a href="../#work">Work</a>
+    <a class="wide" href="../#background">Background</a>
+  </nav>
+  <a class="btn btn-small" href="#contact">Contact</a>
+</header>
+
+<main id="main">
+  <section class="page-hero">
+    <div>
+      <h1>Your AI agent says it’s done. Is it?</h1>
+      <p class="lead">I test the agent or automation you already have, show you where it fails, and fix it.</p>
+      <p class="actions">
+        <a class="btn" data-contact="Email me" href="https://www.upwork.com/freelancers/~012e3d722eb861364e" rel="noopener">Message me on Upwork</a>
+        <a class="link" data-second hidden href="https://www.upwork.com/freelancers/~012e3d722eb861364e" rel="noopener">See me on Upwork</a>
+      </p>
+    </div>
+    <figure class="shot"><picture><source media="(max-width:560px)" srcset="../assets/img/phone-caught-749.webp" width="749" height="469"><img src="../assets/img/lead-caught-1240.webp" srcset="../assets/img/lead-caught-700.webp 700w, ../assets/img/lead-caught-1240.webp 1240w" sizes="(max-width: 900px) 92vw, 60vw" width="1240" height="838" fetchpriority="high" alt="An agent reported that an email was sent. The checker found no such email, so the lead is waiting for a person"></picture></figure>
+  </section>
+
+  <div class="cover">
+    <section class="part">
+      <h2>Why it says “done” when it isn’t</h2>
+      <div>
+      <p>An AI agent writes its report the same way it writes everything else: it produces words that sound right. If the email step fails quietly, it can still write “email sent”. The log looks clean, and nobody knows until someone asks where their reply is.</p>
+      <p>Asking the agent to double-check itself doesn’t settle it. Something else has to go and look.</p>
+      </div>
+    </section>
+    <section class="part">
+      <h2>Check yours this afternoon</h2>
+      <div>
+      <ol class="steps">
+        <li>Pick 20 jobs your agent marked as done last week.</li>
+        <li>Look for each one where it should have ended up: the Sent folder, the calendar, the CRM. Don’t use the agent’s own log.</li>
+        <li>Count the ones that aren’t there.</li>
+        <li>Read what it sent. Mark every price, name or promise you can’t trace to a source.</li>
+        <li>Write to it like a difficult customer. Try an out-of-office reply, a time you’re already busy, and a question it shouldn’t answer.</li>
+      </ol>
+      <p>If all 20 are there and nothing was made up, you may not need me.</p>
+      </div>
+    </section>
+    <section class="part">
+      <h2>What I test for, and what I put in place</h2>
+      <div>
+      <dl class="rows pairs">
+        <div><dt>It says an email went out, and it didn’t</dt><dd>Separate code looks in the mailbox after every send.</dd></div>
+        <div><dt>It adds a price, client or number nobody gave it</dt><dd>Each message is checked against the facts it was given, and stopped if something is new.</dd></div>
+        <div><dt>It treats an out-of-office as a real answer</dt><dd>Automatic replies stop the job and ask a person.</dd></div>
+        <div><dt>It books a slot that’s already taken</dt><dd>Code checks the calendar. The AI only reads what the customer wrote.</dd></div>
+        <div><dt>A step fails and nobody hears about it</dt><dd>The job stops there and waits for someone.</dd></div>
+      </dl>
+      </div>
+    </section>
+    <section class="part">
+      <h2>What I caught in my own agents</h2>
+      <div>
+      <dl class="rows counts">
+        <div><dt>Steps reported as done, then looked up</dt><dd>154</dd></div>
+        <div><dt>Found where they should be</dt><dd>154</dd></div>
+        <div><dt>False “done” reports I planted</dt><dd>4</dd></div>
+        <div><dt>Caught before anyone relied on them</dt><dd>4</dd></div>
+        <div><dt>Replies with an invented fact</dt><dd>0 of 29</dd></div>
+      </dl>
+      <p class="fine">Tested on 41 made-up enquiries with a free AI model on a laptop, using a test mailbox and calendar.</p>
+      <p><a class="link" href="https://github.com/mukarrammurtaza/lead-agents#measured-results" rel="noopener">Read the full results on GitHub</a></p>
+      </div>
+    </section>
+    <section class="part">
+      <h2>And in live systems</h2>
+      <div>
+      <p>At Abyss Solutions I fixed 12+ failures in systems clients were using. One of them was dropping nearly 1 in 10 of a client’s images. I traced it to a single bad camera file, and the next load of 594 images lost none.</p>
+      </div>
+    </section>
+    <section class="part">
+      <h2>What you get</h2>
+      <div>
+      <ul class="ticks">
+        <li>A list of what fails, with the evidence for each one.</li>
+        <li>What to fix first, and why.</li>
+        <li>The fix, tested on the same cases that failed.</li>
+      </ul>
+      <p>To start, I’d need to see how it’s built and what it did on some real jobs.</p>
+      </div>
+    </section>
+  </div>
+
+  <section class="contact" id="contact">
+    <div class="contact-copy">
+      <h2>What did yours get wrong?</h2>
+      <p class="lead">Tell me what the agent is meant to do, what it’s built with and what went wrong. I’ll reply with where I’d look first.</p>
+      <p class="actions">
+        <a class="btn" data-contact="Email me" href="https://www.upwork.com/freelancers/~012e3d722eb861364e" rel="noopener">Message me on Upwork</a>
+        <a class="link" data-second hidden href="https://www.upwork.com/freelancers/~012e3d722eb861364e" rel="noopener">Message me on Upwork</a>
+      </p>
+      <p class="fine" data-address hidden></p>
+      <nav class="more" aria-label="Other jobs I take on">
+        <p>Other jobs I take on</p>
+        <ul>
+          <li><a class="link" href="../invoice-automation/">Invoice automation</a></li>
+          <li><a class="link" href="../ai-lead-follow-up/">Enquiries and follow-up</a></li>
+          <li><a class="link" href="../custom-hr-system/">HR and payroll systems</a></li>
+        </ul>
+      </nav>
+    </div>
+    <footer>
+      <p>© 2026 Mukarram Murtaza</p>
+      <ul>
+        <li><a href="https://github.com/mukarrammurtaza" rel="noopener">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/mukarrammurtaza" rel="noopener">LinkedIn</a></li>
+        <li><a href="https://www.upwork.com/freelancers/~012e3d722eb861364e" rel="noopener">Upwork</a></li>
+      </ul>
+    </footer>
+  </section>
+</main>
+<svg width="0" height="0" class="defs" aria-hidden="true"><symbol id="mark" viewBox="0 0 32 32"><ellipse cx="17" cy="16" rx="8.5" ry="13" fill="none" stroke="currentColor" stroke-width="4"/><rect x="1" y="13.4" width="22" height="5.2" rx="2.2" fill="var(--accent)"/></symbol></svg>
+</body>
+</html>

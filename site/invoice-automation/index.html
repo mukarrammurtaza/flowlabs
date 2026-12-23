@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Invoice Automation: Supplier PDFs Into Your ERP | flowLabs</title>
+<meta name="description" content="I build invoice automation that reads supplier PDFs, matches every line to your own products, checks the prices and maths, and makes a file your ERP can import.">
+<meta name="theme-color" content="#066caa">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="flowLabs">
+<meta property="og:title" content="Stop typing supplier invoices into your ERP">
+<meta property="og:description" content="I build invoice automation that reads supplier PDFs, matches every line to your own products, checks the prices and maths, and makes a file your ERP can import.">
+<!-- SETTING: the site's full address. See README.md if it moves. -->
+<link rel="canonical" href="https://mukarrammurtaza.github.io/flowlabs/invoice-automation/">
+<meta property="og:url" content="https://mukarrammurtaza.github.io/flowlabs/invoice-automation/">
+<meta property="og:image" content="https://mukarrammurtaza.github.io/flowlabs/assets/img/social.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Service",
+   "@id": "https://mukarrammurtaza.github.io/flowlabs/invoice-automation/#service",
+   "name": "Invoice automation",
+   "serviceType": "Invoice automation",
+   "description": "I build invoice automation that reads supplier PDFs, matches every line to your own products, checks the prices and maths, and makes a file your ERP can import.",
+   "url": "https://mukarrammurtaza.github.io/flowlabs/invoice-automation/",
+   "provider": {
+    "@type": "Person",
+    "@id": "https://mukarrammurtaza.github.io/flowlabs/#mukarram",
+    "name": "Mukarram Murtaza",
+    "url": "https://mukarrammurtaza.github.io/flowlabs/"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "flowLabs",
+     "item": "https://mukarrammurtaza.github.io/flowlabs/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Invoice automation",
+     "item": "https://mukarrammurtaza.github.io/flowlabs/invoice-automation/"
+    }
+   ]
+  }
+ ]
+}
+</script>
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
+<link rel="preload" href="../assets/fonts/zalando-sans-expanded-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../style.css">
+<script type="module" src="../main.js"></script>
+</head>
+<body class="page">
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <a class="logo" href="../" aria-label="flowLabs, home page"><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#mark"/></svg>flowLabs</a>
+  <nav aria-label="Main">
+    <a href="../#services">What I do</a>
+    <a class="wide" href="../#how">How I work</a>
+    <a href="../#work">Work</a>
+    <a class="wide" href="../#background">Background</a>
+  </nav>
+  <a class="btn btn-small" href="#contact">Contact</a>
+</header>
+
+<main id="main">
+  <section class="page-hero">
+    <div>
+      <h1>Stop typing supplier invoices into your ERP</h1>
+      <p class="lead">I build a system that reads each invoice, finds the matching product in your list, checks the maths and makes the import file. Anything it can’t prove goes to a person.</p>
+      <p class="actions">
+        <a class="btn" data-contact="Email me" href="https://www.upwork.com/freelancers/~012e3d722eb861364e" rel="noopener">Message me on Upwork</a>
+        <a class="link" data-second hidden href="https://www.upwork.com/freelancers/~012e3d722eb861364e" rel="noopener">See me on Upwork</a>
+      </p>
+    </div>
+    <figure class="shot"><picture><source media="(max-width:560px)" srcset="../assets/img/phone-review-1000.webp" width="1000" height="557"><img src="../assets/img/invoice-review-1296.webp" srcset="../assets/img/invoice-review-700.webp 700w, ../assets/img/invoice-review-1296.webp 1296w" sizes="(max-width: 900px) 92vw, 60vw" width="1296" height="906" fetchpriority="high" alt="Review screen for a supplier invoice, with all nine lines matched to products"></picture></figure>
+  </section>
+
+  <div class="cover">
+    <section class="part">
+      <h2>Reading the PDF is the easy part</h2>
+      <div>
+      <p>Plenty of tools can pull the text out of an invoice. The slow part is working out which of your products each line means, because every supplier describes the same thing differently.</p>
+      <dl class="rows">
+        <div><dt>“GLOVES NITRILE LRG BX/100”</dt><dd>Nitrile Gloves Large</dd></div>
+        <div><dt>“Nitrile Examination Gloves - Large (Box of 100)”</dt><dd>Nitrile Gloves Large</dd></div>
+        <div><dt>“Bath Tissue 2-Ply, 48 Rolls/Case”</dt><dd>Toilet Roll 2-Ply</dd></div>
+      </dl>
+      <p>Match a line to the wrong product and the invoice still looks fine. The cost just lands in the wrong place.</p>
+      </div>
+    </section>
+    <section class="part">
+      <h2>How a line gets matched</h2>
+      <div>
+      <p>It tries the strongest evidence first, and every match says which evidence it used.</p>
+      <ol class="steps">
+        <li>Your own product code, if the supplier printed it.</li>
+        <li>The barcode.</li>
+        <li>A match one of your people confirmed on an earlier invoice.</li>
+        <li>A similar description. This is only a suggestion.</li>
+        <li>An AI’s pick from the five closest products. Also only a suggestion.</li>
+      </ol>
+      <p>Only the first three can go through without a person, and only when the maths is right too. Suggestions wait for someone to confirm them. After that the system remembers.</p>
+      </div>
+    </section>
+    <section class="part">
+      <h2>What it checks before your ERP sees anything</h2>
+      <div>
+      <ul class="ticks">
+        <li>Quantity times price equals the line amount.</li>
+        <li>The lines add up to the subtotal.</li>
+        <li>The price is within 3% of the one you agreed.</li>
+        <li>The invoice hasn’t been exported before.</li>
+        <li>Dates that could be read two ways are flagged, never guessed.</li>
+      </ul>
+      </div>
+    </section>
+    <section class="part">
+      <h2>What happened when I tested it</h2>
+      <div>
+      <dl class="rows counts">
+        <div><dt>Lines accepted without review that were right</dt><dd>40 of 40</dd></div>
+        <div><dt>Products matched</dt><dd>82 of 84</dd></div>
+        <div><dt>Planted price and maths errors flagged</dt><dd>6 of 6</dd></div>
+        <div><dt>Invoice numbers, dates and totals read correctly</dt><dd>48 of 48</dd></div>
+      </dl>
+      <p class="fine">Tested on 12 made-up invoices from three suppliers, with traps built in. Both wrong matches were sent to a person.</p>
+      <p>The checking gets lighter as it learns. For one supplier, every line of the first invoice needed a person. By the fourth, all nine lines went through on their own.</p>
+      <p>Phone photos work too, but each takes about two minutes. Real photos with glare or folds will be harder than my test ones.</p>
+      <p><a class="link" href="https://github.com/mukarrammurtaza/invoice-matcher" rel="noopener">See the code and every result on GitHub</a></p>
+      </div>
+    </section>
+    <section class="part">
+      <h2>What I’d need from you</h2>
+      <div>
+      <ul class="ticks">
+        <li>Your product list, exported from your ERP or a spreadsheet.</li>
+        <li>A handful of old invoices, including the awkward ones.</li>
+        <li>The file format your ERP can import.</li>
+      </ul>
+      <p>The first thing you’d see is a count of what it got right and wrong on your own invoices.</p>
+      <p>It can run on your own computer with a free AI model, so your invoices never leave it.</p>
+      </div>
+    </section>
+  </div>
+
+  <section class="contact" id="contact">
+    <div class="contact-copy">
+      <h2>Got a pile of invoices?</h2>
+      <p class="lead">Tell me roughly how many you get a month, what they look like and which ERP they end up in. I’ll reply with how I’d approach it.</p>
+      <p class="actions">
+        <a class="btn" data-contact="Email me" href="https://www.upwork.com/freelancers/~012e3d722eb861364e" rel="noopener">Message me on Upwork</a>
+        <a class="link" data-second hidden href="https://www.upwork.com/freelancers/~012e3d722eb861364e" rel="noopener">Message me on Upwork</a>
+      </p>
+      <p class="fine" data-address hidden></p>
+      <nav class="more" aria-label="Other jobs I take on">
+        <p>Other jobs I take on</p>
+        <ul>
+          <li><a class="link" href="../fix-ai-agents/">Fixing AI agents</a></li>
+          <li><a class="link" href="../ai-lead-follow-up/">Enquiries and follow-up</a></li>
+          <li><a class="link" href="../custom-hr-system/">HR and payroll systems</a></li>
+        </ul>
+      </nav>
+    </div>
+    <footer>
+      <p>© 2026 Mukarram Murtaza</p>
+      <ul>
+        <li><a href="https://github.com/mukarrammurtaza" rel="noopener">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/mukarrammurtaza" rel="noopener">LinkedIn</a></li>
+        <li><a href="https://www.upwork.com/freelancers/~012e3d722eb861364e" rel="noopener">Upwork</a></li>
+      </ul>
+    </footer>
+  </section>
+</main>
+<svg width="0" height="0" class="defs" aria-hidden="true"><symbol id="mark" viewBox="0 0 32 32"><ellipse cx="17" cy="16" rx="8.5" ry="13" fill="none" stroke="currentColor" stroke-width="4"/><rect x="1" y="13.4" width="22" height="5.2" rx="2.2" fill="var(--accent)"/></symbol></svg>
+</body>
+</html>
