@@ -26,7 +26,7 @@ CUTS = {
         (23.1, 25.9, "Tested on 41 made-up enquiries."),
         (32.2, 34.8, "95% paperless for a 3,000-employee company in Qatar."),
         (36.7, 39.0, "The agent said “email sent”. The checker caught it."),
-        (41.4, 44.3, "Mukarram Murtaza, on Upwork.")]),
+        (41.4, 44.3, "flowLabs. Tell us which job goes first.")]),
     "tall": ((432, 768), 2.5, 4.76, [
         (None, .5, 0, 4.0), ("[data-form=helix]", .46, 1.9, 1.6), ("[data-form=lanes]", .46, 1.8, 1.6),
         ("[data-form=fault]", .46, 1.9, 2.5), (".count-stage", .42, 1.8, 2.8), ("#how > h2", .16, 1.8, 2.6),

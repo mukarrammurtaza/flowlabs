@@ -88,7 +88,7 @@ main{position:relative;z-index:1}
 .count p{margin-top:22px;max-width:46ch}
 
 .cover{position:relative;background:var(--sheet);color:var(--ink);--focus:var(--blue);--mark:var(--blue);--soft:var(--ink-2)}
-.work,.how,.background{padding:var(--gap) var(--gut) 0}
+.work,.how{padding:var(--gap) var(--gut) 0}
 .project{margin-top:clamp(56px,7vw,104px)}
 .project + .project{margin-top:var(--gap)}
 .project h3{font-size:clamp(1.8rem,3.2vw,3rem)}
@@ -107,6 +107,7 @@ main{position:relative;z-index:1}
 .demos{margin-top:var(--gap)}
 .demos h2{font-size:clamp(1.8rem,3.4vw,3.25rem)}
 .demos p{margin-top:18px}
+.earlier + .cases{margin-top:clamp(32px,4vw,56px)}
 .demos + .project h3,.demos ~ .project h3{font-size:clamp(1.6rem,2.6vw,2.4rem)}
 .leads{display:grid;grid-template-columns:minmax(0,8fr) minmax(0,5fr);gap:clamp(28px,5vw,80px);align-items:center}
 .project dl{margin-top:24px;border-top:1px solid var(--line)}
@@ -133,12 +134,6 @@ main{position:relative;z-index:1}
 .ways dl div{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,5fr);gap:8px 32px;padding:22px 0;border-top:1px solid var(--line)}
 .ways .ask{grid-column:2;margin-top:-8px}
 .ways dt{font:600 1.25rem/1.25 var(--wide);letter-spacing:-.02em}
-
-.background{padding-bottom:var(--gap)}
-.background ol{margin-top:clamp(40px,5vw,72px)}
-.background li{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:6px 5vw;padding:26px 0;border-top:1px solid var(--line)}
-.background li p{margin-top:8px}
-.background .when{margin-top:3px;color:var(--ink-2)}
 
 .contact{position:relative;min-height:max(112svh,900px);color:var(--fg);background:linear-gradient(var(--ground),var(--ground-low));display:flex;flex-direction:column;padding:var(--gap) var(--gut) 0;overflow:clip}
 .has-3d .contact{background:none}
@@ -209,8 +204,7 @@ main{position:relative;z-index:1}
   .page-hero .shot img{border-radius:14px}
   .how ol > li,.cases{grid-template-columns:minmax(0,1fr)}
   .how ol > li{gap:24px}
-  .ways,.background li{grid-template-columns:minmax(0,1fr)}
-  .contact{min-height:max(100svh,760px)}
+  .ways,  .contact{min-height:max(100svh,760px)}
   .contact-stage{height:40%}
   .ways .ask{grid-column:auto;margin-top:0}
   .services h2{position:relative}

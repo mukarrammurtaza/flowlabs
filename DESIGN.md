@@ -170,7 +170,7 @@ Cool mid-to-deep blues, white and pale cyan, with one orange that is kept for pe
 
 ### Named Rules
 
-**The Person Rule.** Orange only ever means "a person": the button that reaches Mukarram, and the tiles held for someone to look at. Links, bullets, faults, highlights and decoration use blue or white.
+**The Person Rule.** Orange only ever means "a person": the button that reaches flowLabs, and the tiles held for someone to look at. Links, bullets, faults, highlights and decoration use blue or white.
 
 **The Cool Blue Rule.** The ground runs from #066caa to #044474. It is not royal blue, and no page colour is yellow. Colours inside product screenshots are exempt.
 
@@ -208,7 +208,7 @@ The order is hero, five services, counted results, approach, past work, backgrou
 - **Approach steps:** 5, 4 and 3 parts across.
 - **Lead project:** 12 columns. The main screen runs off the right edge, with two smaller screens below. The demos alternate image and text sides.
 
-At 900px and below the page becomes one column, and each service gets its own 3D stage (46svh) above its text. "How I work" and "Background" leave the header. At 560px and below "What I do" leaves too, the hero and contact stages join the normal flow, and screenshots switch to phone crops. Three-dimensional shapes are placed by the size and position of page elements marked `data-form` and `data-stage`, so layout stays in the CSS.
+At 900px and below the page becomes one column, and each service gets its own 3D stage (46svh) above its text. "How we work" and "Questions" leave the header. At 560px and below "What we do" leaves too, the hero and contact stages join the normal flow, and screenshots switch to phone crops. Three-dimensional shapes are placed by the size and position of page elements marked `data-form` and `data-stage`, so layout stays in the CSS.
 
 ## Elevation & Depth
 
@@ -225,17 +225,17 @@ One text shadow exists. While tiles are changing places, the services heading ge
 - **Tile:** an upright paper record, 1.06 by 1.4 with small round corners, printed with one dark heading bar, five grey-blue lines and a small mark. The 9 by 12px bullet in the approach repeats its outline.
 - **Ring:** a thick torus with an opening clearly larger than a tile. There is only ever one.
 - **Corners:** buttons are gently rounded (12px), product screens slightly more (14px), and the paper invoice nearly square (4px) so it reads as paper. The skip link uses 8px.
-- **Lines:** 2px Sky Rule lines above approach steps, 1px lines between result rows, ways to start and background entries.
+- **Lines:** 2px Sky Rule lines above approach steps, 1px lines between result rows and ways to start.
 
 ## Components
 
 ### Contact button
 Solid, plain and always the same colour. Person Orange with Ink text, 12px corners, 56px high (44px in the header). Hover lightens and press deepens over 0.2s; it does not move or grow. Focus is a 3px outline with a 4px offset, white on blue and Cool Ground on the sheet. There is no disabled state.
 
-It appears in the hero, header and contact section. With an address set in `site/config.js` it says "Email me" and a text link offers Upwork. Without one it says "Message me on Upwork".
+It appears in the hero, header and contact section. With an address set in `site/config.js` it says "Email us". Without one it says "Message us on Upwork".
 
 ### Text link
-Weight 600, at least 44px high, always underlined (1.5px). The underline is white on blue and Cool Ground on the sheet. The text says where it goes: "See Lead Agents on GitHub".
+Weight 600, at least 44px high, always underlined (1.5px). The underline is white on blue and Cool Ground on the sheet. The text says where it goes: "See how Lead Agents works".
 
 ### Header
 Clear and part of the hero at first. After the hero header leaves the screen it returns fixed and slimmer on Header Veil, sliding down in 0.35s. The Contact button is visible at every width.

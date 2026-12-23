@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Fix an AI Agent That Says “Done” When It Isn’t | flowLabs</title>
-<meta name="description" content="Your AI agent says the email was sent, but it wasn’t. How to check it yourself, what usually breaks, and how I test and fix AI agents and automations.">
+<meta name="description" content="Your AI agent says the email was sent, but it wasn’t. How to check it yourself, what usually breaks, and how we test and fix AI agents and automations.">
 <meta name="theme-color" content="#066caa">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="flowLabs">
 <meta property="og:title" content="Your AI agent says it’s done. Is it?">
-<meta property="og:description" content="Your AI agent says the email was sent, but it wasn’t. How to check it yourself, what usually breaks, and how I test and fix AI agents and automations.">
+<meta property="og:description" content="Your AI agent says the email was sent, but it wasn’t. How to check it yourself, what usually breaks, and how we test and fix AI agents and automations.">
 <!-- SETTING: the site's full address. See README.md if it moves. -->
 <link rel="canonical" href="https://mukarrammurtaza.github.io/flowlabs/fix-ai-agents/">
 <meta property="og:url" content="https://mukarrammurtaza.github.io/flowlabs/fix-ai-agents/">
@@ -26,12 +26,12 @@
    "@id": "https://mukarrammurtaza.github.io/flowlabs/fix-ai-agents/#service",
    "name": "AI agent testing and repair",
    "serviceType": "AI agent testing and repair",
-   "description": "Your AI agent says the email was sent, but it wasn’t. How to check it yourself, what usually breaks, and how I test and fix AI agents and automations.",
+   "description": "Your AI agent says the email was sent, but it wasn’t. How to check it yourself, what usually breaks, and how we test and fix AI agents and automations.",
    "url": "https://mukarrammurtaza.github.io/flowlabs/fix-ai-agents/",
    "provider": {
-    "@type": "Person",
-    "@id": "https://mukarrammurtaza.github.io/flowlabs/#mukarram",
-    "name": "Mukarram Murtaza",
+    "@type": "Organization",
+    "@id": "https://mukarrammurtaza.github.io/flowlabs/#company",
+    "name": "flowLabs",
     "url": "https://mukarrammurtaza.github.io/flowlabs/"
    }
   },
@@ -67,10 +67,10 @@
 <header class="top">
   <a class="logo" href="../" aria-label="flowLabs, home page"><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#mark"/></svg>flowLabs</a>
   <nav aria-label="Main">
-    <a href="../#services">What I do</a>
-    <a class="wide" href="../#how">How I work</a>
+    <a href="../#services">What we do</a>
+    <a class="wide" href="../#how">How we work</a>
     <a href="../#work">Work</a>
-    <a class="wide" href="../#background">Background</a>
+    <a class="wide" href="../#questions">Questions</a>
   </nav>
   <a class="btn btn-small" href="#contact">Contact</a>
 </header>
@@ -79,10 +79,9 @@
   <section class="page-hero">
     <div>
       <h1>Your AI agent says it’s done. Is it?</h1>
-      <p class="lead">I test the agent or automation you already have, show you where it fails, and fix it.</p>
+      <p class="lead">We test the agent or automation you already have, show you where it fails, and fix it.</p>
       <p class="actions">
-        <a class="btn" data-contact="Email me" href="https://www.upwork.com/freelancers/~012e3d722eb861364e" rel="noopener">Message me on Upwork</a>
-        <a class="link" data-second hidden href="https://www.upwork.com/freelancers/~012e3d722eb861364e" rel="noopener">See me on Upwork</a>
+        <a class="btn" data-contact="Email us" href="https://www.upwork.com/freelancers/~012e3d722eb861364e" rel="noopener">Message us on Upwork</a>
       </p>
     </div>
     <figure class="shot"><picture><source media="(max-width:560px)" srcset="../assets/img/phone-caught-749.webp" width="749" height="469"><img src="../assets/img/lead-caught-1240.webp" srcset="../assets/img/lead-caught-700.webp 700w, ../assets/img/lead-caught-1240.webp 1240w" sizes="(max-width: 900px) 92vw, 60vw" width="1240" height="838" fetchpriority="high" alt="An agent reported that an email was sent. The checker found no such email, so the lead is waiting for a person"></picture></figure>
@@ -106,11 +105,11 @@
         <li>Read what it sent. Mark every price, name or promise you can’t trace to a source.</li>
         <li>Write to it like a difficult customer. Try an out-of-office reply, a time you’re already busy, and a question it shouldn’t answer.</li>
       </ol>
-      <p>If all 20 are there and nothing was made up, you may not need me.</p>
+      <p>If all 20 are there and nothing was made up, you may not need us.</p>
       </div>
     </section>
     <section class="part">
-      <h2>What I test for, and what I put in place</h2>
+      <h2>What we test for, and what we put in place</h2>
       <div>
       <dl class="rows pairs">
         <div><dt>It says an email went out, and it didn’t</dt><dd>Separate code looks in the mailbox after every send.</dd></div>
@@ -122,23 +121,22 @@
       </div>
     </section>
     <section class="part">
-      <h2>What I caught in my own agents</h2>
+      <h2>What we caught in our own agents</h2>
       <div>
       <dl class="rows counts">
         <div><dt>Steps reported as done, then looked up</dt><dd>154</dd></div>
         <div><dt>Found where they should be</dt><dd>154</dd></div>
-        <div><dt>False “done” reports I planted</dt><dd>4</dd></div>
+        <div><dt>False “done” reports we planted</dt><dd>4</dd></div>
         <div><dt>Caught before anyone relied on them</dt><dd>4</dd></div>
         <div><dt>Replies with an invented fact</dt><dd>0 of 29</dd></div>
       </dl>
       <p class="fine">Tested on 41 made-up enquiries with a free AI model on a laptop, using a test mailbox and calendar.</p>
-      <p><a class="link" href="https://github.com/mukarrammurtaza/lead-agents#measured-results" rel="noopener">Read the full results on GitHub</a></p>
       </div>
     </section>
     <section class="part">
       <h2>And in live systems</h2>
       <div>
-      <p>At Abyss Solutions I fixed 12+ failures in systems clients were using. One of them was dropping nearly 1 in 10 of a client’s images. I traced it to a single bad camera file, and the next load of 594 images lost none.</p>
+      <p>Before flowLabs, our engineer fixed 12+ failures in systems that an inspection software company’s clients were using. One was dropping nearly 1 in 10 of a client’s images. The cause was a single bad camera file. After the fix, the next load of 594 images lost none.</p>
       </div>
     </section>
     <section class="part">
@@ -149,7 +147,7 @@
         <li>What to fix first, and why.</li>
         <li>The fix, tested on the same cases that failed.</li>
       </ul>
-      <p>To start, I’d need to see how it’s built and what it did on some real jobs.</p>
+      <p>To start, we’d need to see how it’s built and what it did on some real jobs.</p>
       </div>
     </section>
   </div>
@@ -157,14 +155,13 @@
   <section class="contact" id="contact">
     <div class="contact-copy">
       <h2>What did yours get wrong?</h2>
-      <p class="lead">Tell me what the agent is meant to do, what it’s built with and what went wrong. I’ll reply with where I’d look first.</p>
+      <p class="lead">Tell us what the agent is meant to do, what it’s built with and what went wrong. We’ll reply with where we’d look first.</p>
       <p class="actions">
-        <a class="btn" data-contact="Email me" href="https://www.upwork.com/freelancers/~012e3d722eb861364e" rel="noopener">Message me on Upwork</a>
-        <a class="link" data-second hidden href="https://www.upwork.com/freelancers/~012e3d722eb861364e" rel="noopener">Message me on Upwork</a>
+        <a class="btn" data-contact="Email us" href="https://www.upwork.com/freelancers/~012e3d722eb861364e" rel="noopener">Message us on Upwork</a>
       </p>
       <p class="fine" data-address hidden></p>
-      <nav class="more" aria-label="Other jobs I take on">
-        <p>Other jobs I take on</p>
+      <nav class="more" aria-label="Other jobs we take on">
+        <p>Other jobs we take on</p>
         <ul>
           <li><a class="link" href="../invoice-automation/">Invoice automation</a></li>
           <li><a class="link" href="../ai-lead-follow-up/">Enquiries and follow-up</a></li>
@@ -173,12 +170,7 @@
       </nav>
     </div>
     <footer>
-      <p>© 2026 Mukarram Murtaza</p>
-      <ul>
-        <li><a href="https://github.com/mukarrammurtaza" rel="noopener">GitHub</a></li>
-        <li><a href="https://www.linkedin.com/in/mukarrammurtaza" rel="noopener">LinkedIn</a></li>
-        <li><a href="https://www.upwork.com/freelancers/~012e3d722eb861364e" rel="noopener">Upwork</a></li>
-      </ul>
+      <p>© 2026 flowLabs</p>
     </footer>
   </section>
 </main>

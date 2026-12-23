@@ -1,13 +1,12 @@
 import { EMAIL } from './config.js';
 
-// Email first, Upwork second, once an address is set in config.js.
+// The contact buttons switch from Upwork to email once an address is set in config.js.
 if (EMAIL) {
   document.querySelectorAll('[data-contact]').forEach((a) => {
     a.href = `mailto:${EMAIL}?subject=${encodeURIComponent('A project for flowLabs')}`;
     a.textContent = a.dataset.contact;
     a.removeAttribute('rel');
   });
-  document.querySelectorAll('[data-second]').forEach((el) => { el.hidden = false; });
   document.querySelectorAll('[data-address]').forEach((el) => { el.textContent = EMAIL; el.hidden = false; });
 }
 

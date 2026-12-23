@@ -1,6 +1,6 @@
 # flowLabs
 
-Mukarram Murtaza's website. Plain HTML, CSS and JavaScript, with one Three.js scene. Everything that gets hosted is in `site/`.
+The flowLabs website. Plain HTML, CSS and JavaScript, with one Three.js scene. Everything that gets hosted is in `site/`.
 
 ## Run it
 
@@ -12,7 +12,7 @@ Then open http://localhost:4173. It needs a server because the scripts are JavaS
 
 ## Settings
 
-1. **Email.** Put your address in `site/config.js`. Until then the main buttons go to Upwork. Once it's set they become "Email me", with Upwork second.
+1. **Email.** Put your address in `site/config.js`. Until then the main buttons go to Upwork. Once it's set they become "Email us" and Upwork no longer appears.
 2. **Address.** Search engines and social previews use `https://mukarrammurtaza.github.io/flowlabs/`. If the site moves, replace that address in every `site/**/index.html`, `site/sitemap.xml` and `tools/pages.py`.
 
 ## Change it
