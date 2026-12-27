@@ -22,6 +22,10 @@ Then open http://localhost:4173. It needs a server because the scripts are JavaS
 - Colours: the variables at the top of `site/style.css`. The 3D scene reads the same ones.
 - The 3D scene: edit `src/scene.js`, then run `tools/build.sh` (needs `esbuild`, from `brew install esbuild`).
 
+## Prices
+
+Prices and times are in `site/index.html` (the `prices` block), and in the "What it costs" part and the `offers` data near the top of `site/invoice-automation/`, `site/ai-lead-follow-up/` and `site/fix-ai-agents/`. Change them together.
+
 ## Put it online for free
 
 GitHub Pages publishes the `site/` folder through `.github/workflows/pages.yml`. It is switched off until you turn it on:

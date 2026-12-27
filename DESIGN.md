@@ -208,7 +208,7 @@ The order is hero, five services, counted results, approach, past work, backgrou
 - **Approach steps:** 5, 4 and 3 parts across.
 - **Lead project:** 12 columns. The main screen runs off the right edge, with two smaller screens below. The demos alternate image and text sides.
 
-At 900px and below the page becomes one column, and each service gets its own 3D stage (46svh) above its text. "How we work" and "Questions" leave the header. At 560px and below "What we do" leaves too, the hero and contact stages join the normal flow, and screenshots switch to phone crops. Three-dimensional shapes are placed by the size and position of page elements marked `data-form` and `data-stage`, so layout stays in the CSS.
+At 900px and below the page becomes one column, and each service gets its own 3D stage (46svh) above its text. "How we work" and "Prices" leave the header. At 560px and below "What we do" leaves too, the hero and contact stages join the normal flow, and screenshots switch to phone crops. Three-dimensional shapes are placed by the size and position of page elements marked `data-form` and `data-stage`, so layout stays in the CSS.
 
 ## Elevation & Depth
 

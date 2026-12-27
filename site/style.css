@@ -5,7 +5,7 @@
   /* the ground: hero, services, results, contact */
   --ground:#066caa; --ground-low:#044474; --fg:#fff; --fg-2:#e3f4fd; --rule:#6cc4ee; --veil:#055a92;
   --panel:#074f7e; --panel-low:#043555;
-  /* orange always means a person: the button that reaches me, and the tiles held for one */
+  /* orange always means a person: the button that reaches us, and the tiles held for one */
   --accent:#ff9254; --accent-hi:#ffad80; --accent-lo:#f57c36;
   /* the reading sheet */
   --sheet:#f4fafd; --ink:#06263b; --ink-2:#3f5d70; --line:#c9dfeb; --blue:#066caa;
@@ -57,7 +57,7 @@ main{position:relative;z-index:1}
 .top nav a{white-space:nowrap;display:inline-flex;align-items:center;min-height:44px;text-decoration:none;font-weight:500}
 .top nav a:hover{text-decoration:underline;text-decoration-color:var(--fg)}
 
-/* after the first scroll the header follows, slimmer, so the way to reach me is always there */
+/* after the first scroll the header follows, slimmer, so the way to reach us is always there */
 .is-scrolled .top{position:fixed;padding-block:8px;background:var(--veil);animation:drop .35s var(--out)}
 @keyframes drop{from{transform:translateY(-100%)}}
 
@@ -131,8 +131,11 @@ main{position:relative;z-index:1}
 .get li::before{content:"";position:absolute;left:0;top:.42em;width:9px;height:12px;border-radius:2px;background:var(--rule)}
 .how .why{font-size:1rem;line-height:1.5}
 .ways{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:24px 5vw;margin-top:clamp(72px,9vw,128px)}
-.ways dl div{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,5fr);gap:8px 32px;padding:22px 0;border-top:1px solid var(--line)}
-.ways .ask{grid-column:2;margin-top:-8px}
+.ways dl div{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,4fr) minmax(0,2.6fr);gap:8px 32px;padding:22px 0;border-top:1px solid var(--line)}
+.ways .ask{grid-column:2}
+.ways .ask p + p{margin-top:12px}
+.ways .price{font:600 1.25rem/1.25 var(--wide);letter-spacing:-.02em;color:#fff}
+.ways .price span{display:block;margin-top:6px;font:400 1.0625rem/1.4 var(--text);letter-spacing:0;color:#d8eefa}
 .ways dt{font:600 1.25rem/1.25 var(--wide);letter-spacing:-.02em}
 
 .contact{position:relative;min-height:max(112svh,900px);color:var(--fg);background:linear-gradient(var(--ground),var(--ground-low));display:flex;flex-direction:column;padding:var(--gap) var(--gut) 0;overflow:clip}
@@ -204,7 +207,8 @@ main{position:relative;z-index:1}
   .page-hero .shot img{border-radius:14px}
   .how ol > li,.cases{grid-template-columns:minmax(0,1fr)}
   .how ol > li{gap:24px}
-  .ways,  .contact{min-height:max(100svh,760px)}
+  .ways{grid-template-columns:minmax(0,1fr)}
+  .contact{min-height:max(100svh,760px)}
   .contact-stage{height:40%}
   .ways .ask{grid-column:auto;margin-top:0}
   .services h2{position:relative}
@@ -219,6 +223,7 @@ main{position:relative;z-index:1}
   .contact footer{margin-top:0}
   .before-after{grid-template-columns:minmax(0,1fr)}
   .ways dl div,.rows:not(.counts) div{grid-template-columns:minmax(0,1fr)}
+  .ways .price{margin-top:8px}
   .page-hero{padding-top:104px}
   .top{gap:16px}
   .top nav{gap:16px}
