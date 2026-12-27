@@ -187,7 +187,7 @@ One family in two widths. The expanded cut gives headlines an engineered, machin
 - **Display** (600, clamp(2.3rem, 5.5vw, 5.5rem), 1): the hero headline, at most 19ch wide, and the contact headline, at most 16ch. Phones up to 560px wide and 760px tall use 2.05rem in the hero.
 - **Headline** (600, clamp(2rem, 4.3vw, 4.25rem), 1.04): one per section. The demos heading inside the work section is smaller, clamp(1.8rem, 3.4vw, 3.25rem).
 - **Project title** (600, clamp(1.8rem, 3.2vw, 3rem), 1.12): the lead project. The two demos step down to clamp(1.6rem, 2.6vw, 2.4rem).
-- **Service title** (600, clamp(1.6rem, 2.7vw, 2.6rem), 1.06): the five jobs beside the 3D.
+- **Service title** (600, clamp(1.6rem, 2.7vw, 2.6rem), 1.06): the six jobs beside the 3D.
 - **Title** (600, clamp(1.4rem, 2.1vw, 2rem), 1.12): approach steps, cases and background entries. The ways-to-start terms are smaller, 1.25rem.
 - **Figure** (600, 1.1875rem, 1.2): measured results at the right end of a row, in the expanded cut.
 - **Lead** (400, clamp(1.15rem, 1.5vw, 1.4rem), 1.45): one intro under a main heading, at most 44ch (50ch in the approach).
@@ -201,7 +201,7 @@ One family in two widths. The expanded cut gives headlines an engineered, machin
 
 Full-width sections share one gutter (clamp(20px, 4.4vw, 72px)) and one large vertical gap (clamp(96px, 13vw, 190px)). There is no centred container. Text starts at the left gutter; the 3D or a screenshot takes the right or the lower half.
 
-The order is hero, five services, counted results, approach, past work, background, contact. The blue ground with 3D opens and closes the page. The approach, work and background sit in one opaque block over it, and the scene stops drawing while that block fills the screen.
+The order is hero, six services, counted results, approach, past work, background, contact. The blue ground with 3D opens and closes the page. The approach, work and background sit in one opaque block over it, and the scene stops drawing while that block fills the screen.
 
 - **Hero:** copy at upper left, tiles running full width through the lower 58%.
 - **Services and results:** 5 to 7 columns, text left, 3D right. The services share one sticky stage (76vh high, 12vh from the top) while the text scrolls.
@@ -264,6 +264,7 @@ All 158 tiles stay on stage through every shape. Each shape has one small loop t
 |---|---|---|
 | Hero and contact | Loose stream through the ring into three lanes | Tiles keep flowing |
 | Answering enquiries | Tall coil | The ring rides up and down as steps come forward |
+| Finding new clients | Loose field of records | The ring glides over it like a lens, and the ones inside straighten up |
 | Reading paperwork | Scatter into five lanes | Records are sorted as they pass |
 | Running the office | Curved wall | Records turn over in a wave |
 | Typing things twice | Two clusters joined by a bridge | Records travel both ways through the ring |
@@ -272,7 +273,7 @@ All 158 tiles stay on stage through every shape. Each shape has one small loop t
 
 The ring is hidden on the curved wall and the results grid, because nothing is being checked there.
 
-**The Two Changes Rule.** Tiles change shape in one of two ways, driven by scroll. *Sweep:* when two shapes share a stage, the ring grows, enters almost edge-on from the left and travels across; each tile sets off as the ring reaches it. *Drop:* when the next shape is further down the page, the ring lies flat above it and the tiles fall through the middle, nearest first. Sweeps only happen between the five services on wide screens. Everything else, and every change at 900px and below, is a drop.
+**The Two Changes Rule.** Tiles change shape in one of two ways, driven by scroll. *Sweep:* when two shapes share a stage, the ring grows, enters almost edge-on from the left and travels across; each tile sets off as the ring reaches it. *Drop:* when the next shape is further down the page, the ring lies flat above it and the tiles fall through the middle, nearest first. Sweeps only happen between the six services on wide screens. Everything else, and every change at 900px and below, is a drop.
 
 **The Held Tile Rule.** The four orange tiles never go through the opening. In a drop they go down the outside of the ring, then in to their place. In a sweep they step forward while the ring goes by behind them. They wait in a row above each shape, or below the grid in the results section. The hero label explains them once: "Couldn't be confirmed. Held for a person."
 

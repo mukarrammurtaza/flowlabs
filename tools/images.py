@@ -1,4 +1,6 @@
-"""Makes the web images in site/assets/img from the neighbouring project repos (read only)."""
+"""Makes the web images in site/assets/img from the neighbouring project repos (read only).
+Not made here: find-clients, find-draft, phone-find and phone-draft. They are screenshots of the Lead Agents
+"Find clients" page, run on a separate copy with five made-up businesses."""
 import pathlib, subprocess, tempfile
 from PIL import Image
 root = pathlib.Path(__file__).resolve().parents[2]

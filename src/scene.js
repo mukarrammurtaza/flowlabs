@@ -21,7 +21,7 @@ const ease = (k) => k * k * (3 - 2 * k);
 const span = (v, a, b) => ease(clamp((v - a) / (b - a)));
 const bump = (v, at, w) => Math.exp(-((v - at) * (v - at)) / (w * w));
 
-// Fixed random values per tile, so every frame (and the promo video) is repeatable.
+// Fixed random values per tile, so every frame is repeatable.
 let seed = 7;
 const rnd = () => { seed = (seed * 16807) % 2147483647; return seed / 2147483647; };
 const R = Array.from({ length: N }, () => Array.from({ length: 6 }, rnd));
@@ -67,6 +67,19 @@ function helix(i, t, o) {
   if (held(i)) return parked(o, t, i - CHECKED, 0, 6.05);
   const k = i / (CHECKED - 1), a = k * TAU * 4.5 + t * 0.16, p = bump(k, scan(t), 0.045), r = 3.3 + p * 0.5;
   set(o, Math.cos(a) * r, (k - 0.5) * 8.2, Math.sin(a) * r, 0.1, -a + Math.PI / 2, 0.06, 0.9 + p * 0.16);
+}
+
+// Finding clients: a loose field of businesses. The ring glides over it like a lens, and the ones inside
+// straighten up and come forward to be read.
+const lens = (t) => [Math.sin(t * 0.34) * 3.5, Math.sin(t * 0.53 + 1) * 2.35];
+function find(i, t, o) {
+  if (held(i)) return parked(o, t, i - CHECKED, 0, 6.0);
+  const c = i % 14, row = Math.floor(i / 14), r = R[i], [lx, ly] = lens(t);
+  const gx = (c - 6.5) * 0.92, gy = (5 - row) * 0.9, dx = gx - lx, dy = gy - ly, d = (dx * dx + dy * dy) / 4.2;
+  const near = Math.exp(-d * d), off = 1 - near;
+  set(o, gx + (r[0] - 0.5) * 0.7 * off, gy + (r[1] - 0.5) * 0.6 * off, near * 0.9 + (r[2] - 0.5) * 1.6 * off,
+    (r[3] - 0.5) * 2.2 * off, (r[4] - 0.5) * 2.8 * off, (r[5] - 0.5) * 1.6 * off + Math.sin(t * 0.4 + r[0] * TAU) * 0.08 * off,
+    mix(0.5, 0.62, near), near);
 }
 
 // Pipelines: scattered on the left, five clean lanes on the right, bad inputs in a row of their own.
@@ -136,6 +149,7 @@ const HIDDEN = [0, 0, 0, 0, 1.15, 0.001];
 const FORMS = {
   flow:   { at: flow,   w: 21, narrow: 14, h: 10.4, cy: 0, tall: 5, ring: () => [GATE, 0, 0, 0.1, 1.02, 1.0], tilt: 0 },
   helix:  { at: helix,  w: 12, narrow: 11, h: 11.8, cy: 0.75, tall: 4.7, ring: (t) => [0, (scan(t) - 0.5) * 8.2, 0, 1.32, 0, 1.62], tilt: 0.12 },
+  find:   { at: find,   yaw: -0.1, w: 13, h: 12, cy: 0.75, tall: 5, ring: (t) => [...lens(t), 0.5, 0, 0.12, 0.8], tilt: 0.08 },
   lanes:  { at: lanes,  w: 12.5, h: 10.8, cy: 0.35, tall: 4.7, ring: () => [0.4, 0, 0, 0, 1.25, 1.35], tilt: 0 },
   wall:   { at: wall,   yaw: -0.16, w: 12, h: 12, cy: 0.75, tall: 5, ring: () => HIDDEN, tilt: 0.1 },
   bridge: { at: bridge, w: 13.4, h: 9.4, cy: 0.8, tall: 3.4, ring: () => [0, 0, 0, 0, 1.2, 0.78], tilt: 0.06 },
